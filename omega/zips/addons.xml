@@ -270,6 +270,32 @@ Backup Pro archives are unchanged.
       <description lang="zh_CN">你是否经常折腾你的 Kodi，因而希望能够有个备份？现在可以通过简单点击来实现。你可以把资料库、播放列表、缩略图、插件和其他配置细节导出到 Kodi 可以写入的任意位置或 Dropgox 云存储空间。备份可以按需运行或通过计划任务执行。 </description>
     </extension>
   </addon>
+  <addon id="script.build.manager" name="Build Manager" version="0.1.0" provider-name="eengert">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0" />
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+      <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" />
+    <extension point="xbmc.addon.metadata">
+      <platform>all</platform>
+      <license>MIT</license>
+      <source>https://github.com/eengert/script.build.manager</source>
+      <assets>
+        <icon>resources/images/icon.png</icon>
+      </assets>
+      <news>Version 0.1.0
+Create Build captures a managed Kodi setup.
+Install Build applies a saved build to this device.
+Update / Repair checks the applied build for supported managed differences and repairs only the changes you review.
+Build Status, Settings and Help are in the native menu.</news>
+      <summary lang="en_US">Capture and apply a managed Kodi setup.</summary>
+      <summary lang="en_GB">Capture and apply a managed Kodi setup.</summary>
+      <description lang="en_US">Build Manager saves a managed Kodi setup as a build and applies it to your devices. Create Build captures a managed Kodi setup. Install Build applies a saved build. Update / Repair checks the applied build for supported managed differences and repairs only the changes you review. Build Status shows whether Kodi needs a restart or Build Manager needs your attention. Build Manager manages supported parts of a saved setup, not every Kodi file.</description>
+      <description lang="en_GB">Build Manager saves a managed Kodi setup as a build and applies it to your devices. Create Build captures a managed Kodi setup. Install Build applies a saved build. Update / Repair checks the applied build for supported managed differences and repairs only the changes you review. Build Status shows whether Kodi needs a restart or Build Manager needs your attention. Build Manager manages supported parts of a saved setup, not every Kodi file.</description>
+    </extension>
+  </addon>
   <addon id="script.redlight.testpopup" name="Test RedLight Autoplay Popup" provider-name="Eric" version="1.0.12">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
