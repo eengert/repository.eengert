@@ -338,7 +338,7 @@ Build Status, Settings and Help are in the native menu.</news>
       <license>MIT</license>
     </extension>
   </addon>
-  <addon id="service.redlight.stylepatch" name="Red Light Style Patch" provider-name="Eric" version="1.8.19">
+  <addon id="service.redlight.stylepatch" name="Red Light Style Patch" provider-name="Eric" version="1.8.20">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
