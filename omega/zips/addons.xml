@@ -270,7 +270,7 @@ Backup Pro archives are unchanged.
       <description lang="zh_CN">你是否经常折腾你的 Kodi，因而希望能够有个备份？现在可以通过简单点击来实现。你可以把资料库、播放列表、缩略图、插件和其他配置细节导出到 Kodi 可以写入的任意位置或 Dropgox 云存储空间。备份可以按需运行或通过计划任务执行。 </description>
     </extension>
   </addon>
-  <addon id="script.build.manager" name="Build Manager" version="0.1.2" provider-name="eengert">
+  <addon id="script.build.manager" name="Build Manager" version="0.1.3" provider-name="eengert">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -285,10 +285,9 @@ Backup Pro archives are unchanged.
       <assets>
         <icon>resources/images/icon.png</icon>
       </assets>
-      <news>Version 0.1.2
-Create Build now looks for each add-on's original package in the repository it was installed from, then the official repository, then your File Manager sources, before it asks about a local copy.
-Repository add-ons whose original package can't be found are saved from their installed copies without a question, and the summary says how many.
-Other add-ons still ask before a local copy is saved.
+      <news>Version 0.1.3 (diagnostic beta)
+When Create Build cannot save a build, it now lists each add-on that blocked it, with its exact version and the reason, and says whether leaving it out was offered. The Kodi log has one matching line per add-on.
+Create Build otherwise behaves as in 0.1.2.
 Install Build and Update / Repair are unchanged.</news>
       <summary lang="en_US">Capture and apply a managed Kodi setup.</summary>
       <summary lang="en_GB">Capture and apply a managed Kodi setup.</summary>
