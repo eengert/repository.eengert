@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<addon id="script.build.manager" name="Build Manager" version="0.1.5" provider-name="eengert">
+<addon id="script.build.manager" name="Build Manager" version="0.1.6" provider-name="eengert">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
   </requires>
@@ -14,9 +14,11 @@
     <assets>
       <icon>resources/images/icon.png</icon>
     </assets>
-    <news>Version 0.1.5
-The Build Transfer Folder setting now lists your existing Kodi File Manager sources, including SMB and NFS shares.
-Everything else is unchanged from 0.1.4.</news>
+    <news>Version 0.1.6
+Improved handling of unavailable add-on sources.
+When a repository redirects to an unrelated location, Create Build now offers the safe local-copy fallback instead of stopping.
+Acquisition failure messages are more descriptive.
+Everything else is unchanged from 0.1.5.</news>
     <summary lang="en_US">Capture and apply a managed Kodi setup.</summary>
     <summary lang="en_GB">Capture and apply a managed Kodi setup.</summary>
     <description lang="en_US">Build Manager saves a managed Kodi setup as a build and applies it to your devices. Create Build captures a managed Kodi setup. Install Build applies a saved build. Update / Repair checks the applied build for supported managed differences and repairs only the changes you review. Build Status shows whether Kodi needs a restart or Build Manager needs your attention. Build Manager manages supported parts of a saved setup, not every Kodi file.</description>
