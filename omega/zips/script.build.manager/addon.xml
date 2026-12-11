@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<addon id="script.build.manager" name="Build Manager" version="0.1.4" provider-name="eengert">
+<addon id="script.build.manager" name="Build Manager" version="0.1.5" provider-name="eengert">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
   </requires>
@@ -14,12 +14,9 @@
     <assets>
       <icon>resources/images/icon.png</icon>
     </assets>
-    <news>Version 0.1.4
-Create Build now works with more real-world add-ons. Add-ons whose original package is packed under a differently named folder are accepted when their content matches exactly.
-When an add-on's original package differs from the copy installed on this device, or cannot be unpacked exactly here (file names that differ only by letter case), Create Build offers to package your installed copy (automatically for repository add-ons) instead of failing. It never claims to know why the files differ.
-Platform-specific binary add-ons are never packaged; you can leave them out of the build.
-Kodi 21.1 and 21.3 on macOS are recognized. Failure details are shown on a scrollable page.
-Install Build and Update / Repair are unchanged.</news>
+    <news>Version 0.1.5
+The Build Transfer Folder setting now lists your existing Kodi File Manager sources, including SMB and NFS shares.
+Everything else is unchanged from 0.1.4.</news>
     <summary lang="en_US">Capture and apply a managed Kodi setup.</summary>
     <summary lang="en_GB">Capture and apply a managed Kodi setup.</summary>
     <description lang="en_US">Build Manager saves a managed Kodi setup as a build and applies it to your devices. Create Build captures a managed Kodi setup. Install Build applies a saved build. Update / Repair checks the applied build for supported managed differences and repairs only the changes you review. Build Status shows whether Kodi needs a restart or Build Manager needs your attention. Build Manager manages supported parts of a saved setup, not every Kodi file.</description>
