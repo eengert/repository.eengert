@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<addon id="script.build.manager" name="Build Manager" version="0.1.7" provider-name="eengert">
+<addon id="script.build.manager" name="Build Manager" version="0.1.8" provider-name="eengert">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
   </requires>
@@ -14,10 +14,9 @@
     <assets>
       <icon>resources/images/icon.png</icon>
     </assets>
-    <news>Version 0.1.7
-New Export Build and Import Build rows in the main menu let you copy a saved build, with every exact add-on package, to another device through your Build Transfer Folder (a local folder, SMB or NFS share). Private settings and credentials are never included.
-Create Build can offer to export the build it just saved.
-Everything else is unchanged from 0.1.6.</news>
+    <news>Version 0.1.8
+Create Build is unchanged. Install Build and Update / Repair can now replace an installed add-on whose version differs from the saved build with the exact saved package, after you review it, and Build Status can help you recover if a replacement fails. If the configuration step after a restart is refused, Build Manager now says which check refused and why.
+Everything else is unchanged from 0.1.7.</news>
     <summary lang="en_US">Capture and apply a managed Kodi setup.</summary>
     <summary lang="en_GB">Capture and apply a managed Kodi setup.</summary>
     <description lang="en_US">Build Manager saves a managed Kodi setup as a build and applies it to your devices. Create Build captures a managed Kodi setup. Install Build applies a saved build. Update / Repair checks the applied build for supported managed differences and repairs only the changes you review. Build Status shows whether Kodi needs a restart or Build Manager needs your attention. Build Manager manages supported parts of a saved setup, not every Kodi file.</description>
