@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<addon id="script.build.manager" name="Build Manager" version="0.1.9" provider-name="eengert">
+<addon id="script.build.manager" name="Build Manager" version="0.1.10" provider-name="eengert">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
   </requires>
@@ -14,10 +14,11 @@
     <assets>
       <icon>resources/images/icon.png</icon>
     </assets>
-    <news>Version 0.1.9
-Checking a build in Install Build and Update / Repair is much faster: each saved add-on package is now fully verified once instead of several times (a native check of a large build went from about a minute to about seven seconds with the same review). Create Build is unchanged.
-After Install Build or Update / Repair replaces software, the Restart Required choice is now prepared while the progress dialog is still showing, so it appears at once. This was verified by review and offline tests but not yet in a native Kodi session. Install Build and Update / Repair also write a short timing report to the Kodi log.
-Everything else is unchanged from 0.1.8.</news>
+    <news>Version 0.1.10
+The Install Build and Update / Repair review is easier to understand. Compatible add-ons that will stay installed are grouped into one summary, with a separate Compatible Add-ons page for their names and installed versions. Skin status and the Configuration section are shown separately, so an already-active skin does not imply its saved configuration will be skipped.
+Review navigation now uses Left to enter the review text and Right to return to the action buttons.
+Native verification on Kodi 21.3 with Arctic Fuse 3 confirmed the Update / Repair review, compatible-add-on details, skin and configuration messages, and basic Left/Right navigation. The Install Build review, scroll-key behavior, and Estuary/Default skins have not yet been tested natively. Returning from the review text currently focuses the first action button.
+Create Build and installation behavior are otherwise unchanged.</news>
     <summary lang="en_US">Capture and apply a managed Kodi setup.</summary>
     <summary lang="en_GB">Capture and apply a managed Kodi setup.</summary>
     <description lang="en_US">Build Manager saves a managed Kodi setup as a build and applies it to your devices. Create Build captures a managed Kodi setup. Install Build applies a saved build. Update / Repair checks the applied build for supported managed differences and repairs only the changes you review. Build Status shows whether Kodi needs a restart or Build Manager needs your attention. Build Manager manages supported parts of a saved setup, not every Kodi file.</description>
