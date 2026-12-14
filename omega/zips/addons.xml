@@ -270,7 +270,7 @@ Backup Pro archives are unchanged.
       <description lang="zh_CN">你是否经常折腾你的 Kodi，因而希望能够有个备份？现在可以通过简单点击来实现。你可以把资料库、播放列表、缩略图、插件和其他配置细节导出到 Kodi 可以写入的任意位置或 Dropgox 云存储空间。备份可以按需运行或通过计划任务执行。 </description>
     </extension>
   </addon>
-  <addon id="script.build.manager" name="Build Manager" version="0.1.8" provider-name="eengert">
+  <addon id="script.build.manager" name="Build Manager" version="0.1.9" provider-name="eengert">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -285,9 +285,10 @@ Backup Pro archives are unchanged.
       <assets>
         <icon>resources/images/icon.png</icon>
       </assets>
-      <news>Version 0.1.8
-Create Build is unchanged. Install Build and Update / Repair can now replace an installed add-on whose version differs from the saved build with the exact saved package, after you review it, and Build Status can help you recover if a replacement fails. If the configuration step after a restart is refused, Build Manager now says which check refused and why.
-Everything else is unchanged from 0.1.7.</news>
+      <news>Version 0.1.9
+Checking a build in Install Build and Update / Repair is much faster: each saved add-on package is now fully verified once instead of several times (a native check of a large build went from about a minute to about seven seconds with the same review). Create Build is unchanged.
+After Install Build or Update / Repair replaces software, the Restart Required choice is now prepared while the progress dialog is still showing, so it appears at once. This was verified by review and offline tests but not yet in a native Kodi session. Install Build and Update / Repair also write a short timing report to the Kodi log.
+Everything else is unchanged from 0.1.8.</news>
       <summary lang="en_US">Capture and apply a managed Kodi setup.</summary>
       <summary lang="en_GB">Capture and apply a managed Kodi setup.</summary>
       <description lang="en_US">Build Manager saves a managed Kodi setup as a build and applies it to your devices. Create Build captures a managed Kodi setup. Install Build applies a saved build. Update / Repair checks the applied build for supported managed differences and repairs only the changes you review. Build Status shows whether Kodi needs a restart or Build Manager needs your attention. Build Manager manages supported parts of a saved setup, not every Kodi file.</description>
