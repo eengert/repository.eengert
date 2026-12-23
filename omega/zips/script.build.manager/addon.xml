@@ -1,7 +1,8 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<addon id="script.build.manager" name="Build Manager" version="0.1.23" provider-name="eengert">
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.build.manager"
+    name="Build Manager" version="0.1.24" provider-name="eengert">
   <requires>
-    <import addon="xbmc.python" version="3.0.0" />
+    <import addon="xbmc.python" version="3.0.0"/>
   </requires>
   <extension point="xbmc.python.script" library="default.py">
     <provides>executable</provides>
@@ -14,7 +15,9 @@
     <assets>
       <icon>resources/images/icon.png</icon>
     </assets>
-    <news>Version 0.1.23 (private beta)
+    <news>Version 0.1.24 (private beta)
+Meant to fix Create Build failing on Apple TV right after you enter a name, and the startup error that comes from the same cause: Kodi there may not open the folders above its own app folder, and Build Manager no longer needs to. Not yet confirmed on an Apple TV. If saved builds cannot be read, Create now says so instead of saying the capture failed.
+Version 0.1.23
 After Import Build, the completion page now offers Install Build for exactly the build just imported (also when it was already in the library), through the usual review, or Close. Delete Build lets you tick several builds and confirm them once; it reports what happened to each.
 Version 0.1.22
 Delete Build now stays safe if it is interrupted part way (Kodi closed, disk full): Build Status and the library keep working, the same build can be imported again, and leftover saved data is removed by the next deletion. The confirmation now says that shared package files stay and may keep using disk space.
@@ -30,7 +33,7 @@ Version 0.1.17
 Install Build can now replace an add-on that also comes with Kodi, when the version saved in the build is newer than Kodi's own copy. Before, it refused any such add-on even when your installed copy was already newer than Kodi's (for example The Movie Database Python and TMDb TV Shows). When it cannot, the Install review now says why: Kodi would keep using its own copy.
 Kodi's own busy indicator now shows while Build Status, the Install and Update / Repair lists, Create's preview and the Export checks load, and closes before the next screen. Create no longer says "No private settings saved" when the build holds private add-on data. The Install chooser now reads "Full Build" next to "Software Only".
 Version 0.1.16
-Build Status &gt; Recover &gt; Turn Add-ons Back On now also ends an Install that stopped after it turned add-ons off and before it saved anything (the stop shown as "needs attention" after a restart): it turns the add-ons back on, restores your original update setting and ends the unfinished Install, so you can run Install again. It can also turn on an add-on you had turned off yourself, and if Build Manager switched your skin away, Estuary stays active until you choose your own skin again. Nothing is deleted. Not offered once saved data may have been written, or after an add-on was replaced.
+Build Status > Recover > Turn Add-ons Back On now also ends an Install that stopped after it turned add-ons off and before it saved anything (the stop shown as "needs attention" after a restart): it turns the add-ons back on, restores your original update setting and ends the unfinished Install, so you can run Install again. It can also turn on an add-on you had turned off yourself, and if Build Manager switched your skin away, Estuary stays active until you choose your own skin again. Nothing is deleted. Not offered once saved data may have been written, or after an add-on was replaced.
 Version 0.1.15
 Fixes Create Build losing the saved add-on data (including the Arctic Fuse 3 skin settings) when it ran after another Build Manager script in the same Kodi session: the build was saved but reported only that the add-on data could not be saved. This affects Create Build; Install Build and Update / Repair are unchanged.
 Version 0.1.14
@@ -39,7 +42,7 @@ Version 0.1.13
 Fixes Install of a build whose held add-on (for example TMDb Helper) is installed at another version: it stays disabled across the first restart, is replaced by its saved version after it, and Kodi restarts once more before any data is restored.
 Version 0.1.12
 Create Build, Install Build and Update / Repair: Install Build now reproduces the saved build: add-ons that differ from the saved versions are replaced by their saved versions (Update / Repair too), and add-ons that are not in the build are turned off, never uninstalled. Add-ons Kodi itself provides and Build Manager are left alone. The review shows one warning: back up your Kodi folder first, because Build Manager cannot undo a finished install.
-If turning those add-ons off fails or is interrupted, the build stays applied, everything switched off is switched back on where possible, and Build Status &gt; Recover &gt; Turn Add-ons Back On finishes the job.
+If turning those add-ons off fails or is interrupted, the build stays applied, everything switched off is switched back on where possible, and Build Status > Recover > Turn Add-ons Back On finishes the job.
 Arctic Fuse 3 3.8.6 with Skin Variables 2.3.23 joins 3.3.12 and 3.7.3 for skin settings, menus and widgets (verified against Skin Variables' own builders, not yet in Kodi itself). More add-on data is carried (up to 1000 files per add-on).
 The Install review and Build Status are shorter. Verified natively only on Kodi 21.3 with synthetic data.</news>
     <summary lang="en_US">Capture and apply a managed Kodi setup.</summary>
