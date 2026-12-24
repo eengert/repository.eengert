@@ -270,7 +270,7 @@ Backup Pro archives are unchanged.
       <description lang="zh_CN">你是否经常折腾你的 Kodi，因而希望能够有个备份？现在可以通过简单点击来实现。你可以把资料库、播放列表、缩略图、插件和其他配置细节导出到 Kodi 可以写入的任意位置或 Dropgox 云存储空间。备份可以按需运行或通过计划任务执行。 </description>
     </extension>
   </addon>
-  <addon id="script.build.manager" name="Build Manager" version="0.1.25" provider-name="eengert">
+  <addon id="script.build.manager" name="Build Manager" version="0.1.26" provider-name="eengert">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -285,7 +285,9 @@ Backup Pro archives are unchanged.
       <assets>
         <icon>resources/images/icon.png</icon>
       </assets>
-      <news>Version 0.1.25 (private beta)
+      <news>Version 0.1.26 (private beta)
+Meant to fix Create Build failing on Apple TV because Kodi's built-in parts could not be verified there. Also accepts a downloaded package that carries the author's .git folder when the installed add-on does not have it (this stopped Super Favourites). Not yet confirmed on an Apple TV.
+Version 0.1.25
 Fixes Create Build stopping at the preview with "Capture could not be completed safely" when a selected add-on has capital letters in its ID (for example a repository). Kodi allows such IDs and Build Manager now does too. A choice that still cannot be saved is now reported as that.
 Version 0.1.24
 Meant to fix Create Build failing on Apple TV right after you enter a name, and the startup error that comes from the same cause: Kodi there may not open the folders above its own app folder, and Build Manager no longer needs to. Not yet confirmed on an Apple TV. If saved builds cannot be read, Create now says so instead of saying the capture failed.
