@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="script.build.manager"
-    name="Build Manager" version="0.1.27" provider-name="eengert">
+    name="Build Manager" version="0.1.28" provider-name="eengert">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -15,7 +15,9 @@
     <assets>
       <icon>resources/images/icon.png</icon>
     </assets>
-    <news>Version 0.1.27 (private beta)
+    <news>Version 0.1.28 (private beta)
+Fixes 0.1.27: a changed skin file could be treated as matching its published package and be lost, for example a custom Skin Variables file. Only files Arctic Fuse 3 really regenerates are now set aside. A missing skin is reported even when the build saved nothing else, without hiding the other counts. Update from 0.1.27 and create the build again.
+Version 0.1.27
 Build Manager no longer needs an update for each new Kodi, skin or add-on release. Arctic Fuse 3 settings, menus and widgets are saved for any release (3.8.8 was left out), and you are told when they could not be saved or restored. A build saved without them must be created again.
 Version 0.1.26
 Meant to fix Create Build failing on Apple TV because Kodi's built-in parts could not be verified there. Also accepts a downloaded package that carries the author's .git folder when the installed add-on does not have it (this stopped Super Favourites). Not yet confirmed on an Apple TV.
