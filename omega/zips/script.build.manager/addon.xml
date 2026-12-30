@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="script.build.manager"
-    name="Build Manager" version="0.1.33" provider-name="eengert">
+    name="Build Manager" version="0.1.34" provider-name="eengert">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -15,7 +15,9 @@
     <assets>
       <icon>resources/images/icon.png</icon>
     </assets>
-    <news>Version 0.1.33 (private beta)
+    <news>Version 0.1.34 (private beta)
+A build made with Estuary now carries your Estuary settings, home menu choices, theme, colours, fonts and zoom. Pictures chosen from this device are not copied, and Install says so. Create the build again to include them.
+Version 0.1.33
 A build can now be created while Kodi's own Estuary skin is selected. Install selects the destination's own copy of Estuary.
 Version 0.1.32
 Exit Kodi and Restart Now show the busy spinner until Kodi closes. Delete Build can also remove the matching exported ZIPs, only if you choose to.
