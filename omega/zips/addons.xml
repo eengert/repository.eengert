@@ -270,7 +270,7 @@ Backup Pro archives are unchanged.
       <description lang="zh_CN">你是否经常折腾你的 Kodi，因而希望能够有个备份？现在可以通过简单点击来实现。你可以把资料库、播放列表、缩略图、插件和其他配置细节导出到 Kodi 可以写入的任意位置或 Dropgox 云存储空间。备份可以按需运行或通过计划任务执行。 </description>
     </extension>
   </addon>
-  <addon id="script.build.manager" name="Build Manager" version="0.1.37" provider-name="eengert">
+  <addon id="script.build.manager" name="Build Manager" version="0.1.38" provider-name="eengert">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -285,7 +285,9 @@ Backup Pro archives are unchanged.
       <assets>
         <icon>resources/images/icon.png</icon>
       </assets>
-      <news>Version 0.1.37 (private beta)
+      <news>Version 0.1.38 (private beta)
+Fixes saving a build on Android, such as on a Shield, which failed with &quot;saving could not be verified&quot;. The log now says which step failed and how long Create's processing takes.
+Version 0.1.37 (private beta)
 Creating a build on Android now verifies Kodi's own built-in add-ons and is much faster with a large package cache. Saving files to Android shared storage no longer risks writing over a file that appears at the same moment.
 Version 0.1.36 (private beta)
 Build Manager now works with Kodi's home folder on Android, such as on a Shield, where Create could not read any installed add-on. Saving and installing also no longer depend on file features that Android storage lacks. Not yet confirmed on an Android device.
